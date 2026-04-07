@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets
+.env
+.env.local
+.env.*
+.env.production
+.env.development
+
+# Database
+pgdata
+*.db
+*.sqlite
